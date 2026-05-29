@@ -1,0 +1,7 @@
+PyTorch
+torchvision
+timm
+scikit-learn
+matplotlib
+opencv
+grad-cam
