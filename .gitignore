@@ -1,0 +1,29 @@
+# Virtual Environments
+venv/
+env/
+.env
+
+# System Files
+.DS_Store
+
+# Datasets and Data Directories
+data/
+dataset/
+dataset2/
+
+# Large Model Weights
+*.pth
+*.pt
+*.onnx
+*.h5
+*.weights
+
+# Results and Outputs
+results/
+# If you want to keep your specific .png files for a README, you can comment this out or explicitly add them
+# *.png 
+
+# Python Caches & Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
